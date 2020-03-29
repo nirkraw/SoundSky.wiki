@@ -9,9 +9,9 @@
 | created_at    | data          | not null |
 | updated_at    | data          | not null |
 
-* index on _username_, unique: true
-* index on _email_, unique: true
-* index on _session_token_, unique: true
+* index on _username_,  unique: true
+* index on _email_,  unique: true
+* index on _session_token_,  unique: true
 
 ## tracks
 
@@ -25,8 +25,8 @@
 
 
 * index on _title_
-* _artist_id_ references _users_, unique: true
-* _playlist_id_ references _playlists_, unique: true
+* _artist_id_ references _users_,  unique: true
+* _playlist_id_ references _playlists_,  unique: true
 
 ## playlists
 
@@ -40,8 +40,8 @@
 
 
 * index on _title_
-* _host_id_ references _users_, unique: true
-* _host_id_ references _tracks_, unique: true
+* _host_id_ references _users_,  unique: true
+* _host_id_ references _tracks_,  unique: true
 
 ## likes  
 
@@ -51,8 +51,8 @@
 | user_id       | string        | not null, indexed, foreign_key |
 | track_id       | integer      | not null, indexed, foreign_key |
 
-* index on _user_id_, references _users_
-* index on _track_id_, references _tracks_
+* index on _user_id_,  references _users_
+* index on _track_id_,  references _tracks_
 
 ## comments 
 
@@ -63,6 +63,6 @@
 | track_id      | integer       | not null, indexed, foreign_key |
 | comment_id    | integer       | not null, indexed, foreign_key |
 
-* index on _user_id_, references _users_
-* index on _track_id_, references _tracks_
-* index on _comment_id_, references _comments_
+* index on _user_id_,  references _users_
+* index on _track_id_,  references _tracks_
+* index on _comment_id_,  references _comments_
