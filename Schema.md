@@ -51,8 +51,8 @@
 | user_id       | string        | not null, indexed, foreign_key |
 | track_id       | integer      | not null, indexed, foreign_key |
 
-* index on _user_id__, references __users__
-* index on _track_id__, references __tracks__
+* index on _user_id_, references _users_
+* index on _track_id_, references _tracks_
 
 ## comments 
 
@@ -63,6 +63,6 @@
 | track_id      | integer       | not null, indexed, foreign_key |
 | comment_id    | integer       | not null, indexed, foreign_key |
 
-* index on __user_id__, references __users__
-* index on __track_id__, references __tracks__
-* index on __comment_id__, references __comments__
+* index on _user_id_, references _users_
+* index on _track_id_, references _tracks_
+* index on _comment_id_, references _comments_
