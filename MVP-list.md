@@ -2,7 +2,7 @@
 ## 2. New account creation, login, and guest/demo login 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (uploading, liking, commenting, search)
+* Users can't use certain features without logging in (upload, like, comment, search)
 ## 3. Songs and Playlists
 * Logged in users can upload/delete/edit a song
 * Users can play a song
