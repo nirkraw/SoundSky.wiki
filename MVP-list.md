@@ -16,5 +16,5 @@
 * Users have a private dashboard of liked tracks and playlists.
 * Users have a public profile with their own tracks and bio
 ## 6. Search Tracks, Artists, Playlists 
-* Users can search for tracks, artists, and playlists through text to see that artist's profile
+* Users can search for tracks, artists, and playlists through text
 ## 7. Production README 
