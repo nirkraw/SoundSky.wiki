@@ -22,8 +22,8 @@
 | album_id      | integer       |  |
 | playlist_id   | integer       | not null, unique |
 | title         | string        | not null |
-| description   | string        | not null |
-| genre         | string        | not null |
+| description   | string        |  |
+| genre         | string        |  |
 
 * index on _title_
 * _artist_id_ references _users_,  unique: true
