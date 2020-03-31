@@ -19,14 +19,30 @@
 | ------------- |:-------------:|:-----------------:|
 | id            | integer       | not null, primary |
 | artist_id     | integer       | not null, indexed, foreign_key |
+| album_id      | integer       |  |
 | playlist_id   | integer       | not null, unique |
 | title         | string        | not null |
+| description   | string        | not null |
 | genre         | string        | not null |
-
 
 * index on _title_
 * _artist_id_ references _users_,  unique: true
 * _playlist_id_ references _playlists_,  unique: true
+
+## albums
+
+| **Column Name**| **Data type**| **Details**|
+| ------------- |:-------------:|:-----------------:|
+| id            | integer       | not null, primary |
+| artist_id     | integer       | not null, indexed, foreign_key |
+| title         | string        | not null |
+| genre         | string        | not null |
+| description   | string        | not null |
+
+
+
+* index on _title_
+* _artist_id_ references _users_,  unique: true
 
 ## playlists
 
