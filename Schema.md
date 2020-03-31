@@ -52,7 +52,7 @@
 | title         | string        | not null |
 | host_id       | integer       | not null, foreign_key |
 | track_id      | integer       | not null |
-| genre         | string        | not null |
+| description   | string        | not null |
 
 
 * index on _title_
