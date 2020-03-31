@@ -26,38 +26,25 @@
 | genre         | string        |  |
 
 * index on _title_
-* _artist_id_ references _users_,  unique: true
-* _playlist_id_ references _playlists_,  unique: true
+* _artist_id_ references _users_
+* _playlist_id_ references _playlists_
 
-## albums
-
-| **Column Name**| **Data type**| **Details**|
-| ------------- |:-------------:|:-----------------:|
-| id            | integer       | not null, primary |
-| artist_id     | integer       | not null, indexed, foreign_key |
-| title         | string        | not null |
-| genre         | string        | not null |
-| description   | string        | not null |
-
-
-
-* index on _title_
-* _artist_id_ references _users_,  unique: true
 
 ## playlists
 
 | **Column Name**| **Data type**| **Details**|
 | ------------- |:-------------:|:-----------------:|
 | id            | integer       | not null, primary |
-| title         | string        | not null |
 | host_id       | integer       | not null, foreign_key |
-| track_id      | integer       | not null |
-| description   | string        | not null |
+| playlist_type | string        | not null |
+| title         | string        | not null |
+| description   | string        |  |
+| genre         | string        |  |
 
 
 * index on _title_
-* _host_id_ references _users_,  unique: true
-* _host_id_ references _tracks_,  unique: true
+* _host_id_ references _users_
+* _playlist_type_ is [Playlist, Album, EP, Single, Collaboration] 
 
 ## likes  
 
