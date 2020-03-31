@@ -11,9 +11,13 @@
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "Elton John"
+      },
+      4: {
+        id: 4,
+        username: "John Doe"
       }
+
     },
     tracks {
       11: {
@@ -21,8 +25,8 @@
         title: "Assassin",
         genre: Pop-rock",
         description: null,
-        album_id: 1
-        artist_id: 1
+        album_id: 1,
+        artist_id: 1,
         playlists_id: [243, 543]
       },
       25: {
@@ -31,9 +35,17 @@
         genre: 80's Pop",
         description: null,
         album_id: null,
-        artist_id: 2
+        artist_id: 2,
         playlists_id: [3, 24, 43, 344]
       },
+     36: {
+        id: 36,
+        title: "Your Song",
+        genre: "Rock",
+        description: null,
+        album_id: 5,
+        artist_id: 3,
+        playlists_id: [5, 24, 132]
       }
     },
     albums: {
@@ -45,15 +57,75 @@
                       November 17, 2009 by Columbia Records."
         artist_id: 1
       },
+      5: {
+        id: 5
+        title: "Elton John",
+        genre: Rock",
+        description: "Elton John is the second studio album by English singer-songwriter Elton John, released on 10 April 
+                      1970 by DJM Records"
+        artist_id: 1
+      }
     }
+    playlists: {
+      24: {
+        id: 24
+        title: "BEST ballads of the 80's",
+        description: "There's never been a decade quite like it, sit back and take in the most chilling love songs known to 
+                      man",
+        track_id: [34, 434 , 2234, 43, 12, 32, 5],
+        host_id: 4
+      },
+     84: {
+        id: 84
+        title: "dance, dance, dance",
+        description: "Get up, move!",
+        track_id: [33, 58, 298, 32, 43434, 54545 ,23, 32, 22, 25],
+        host_id: 4
+      }
+   likes: {
+     55: {
+        id: 5
+        user_id: 4
+        track_id: 5
+      },
+     261: {
+        id: 55
+        user_id: 3
+        track_id: 34
+      },
+     67: {
+        id: 67
+        user_id: 4
+        track_id: 5
+      }
+    comments: {
+      543: {
+        id: 543
+        user_id: 4
+        track_id: 5
+        comment_id: 2
+      },
+     544: {
+        id: 543
+        user_id: 4
+        track_id: 5
+        parent_comment_id: 2
+      },
+     53: {
+        id: 543
+        user_id: 67
+        track_id: 51
+        parent_comment_id: null
+      }
   },
 
   ui: {
-    loading: true/false
+    loading: false,
+    modal: "modal1"
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Enter a valid email address or profile url", "This password is incorrect."],
+    upload: ["Enter a title"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 5 }
 }
