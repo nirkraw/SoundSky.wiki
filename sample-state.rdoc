@@ -1,0 +1,59 @@
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "John Mayer"
+      },
+      2: {
+        id: 2,
+        username: "Michael Jackson"
+      },
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    tracks {
+      11: {
+        id: 11,
+        title: "Assassin",
+        genre: Pop-rock",
+        description: null,
+        album_id: 1
+        artist_id: 1
+        playlists_id: [243, 543]
+      },
+      25: {
+        id: 25,
+        title: "The Way You Make Me Feel",
+        genre: 80's Pop",
+        description: null,
+        album_id: null,
+        artist_id: 2
+        playlists_id: [3, 24, 43, 344]
+      },
+      }
+    },
+    albums: {
+      1: {
+        id: 1
+        title: "Battle Studies",
+        genre: Pop-rock",
+        description: "Battle Studies is the fourth studio album by American singer-songwriter John Mayer, released on 
+                      November 17, 2009 by Columbia Records."
+        artist_id: 1
+      },
+    }
+  },
+
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
