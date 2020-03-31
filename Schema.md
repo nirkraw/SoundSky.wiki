@@ -19,8 +19,7 @@
 | ------------- |:-------------:|:-----------------:|
 | id            | integer       | not null, primary |
 | artist_id     | integer       | not null, indexed, foreign_key |
-| album_id      | integer       |  |
-| playlist_id   | integer       | not null, unique |
+| playlist_id   | integer       |  |
 | title         | string        | not null |
 | description   | string        |  |
 | genre         | string        |  |
