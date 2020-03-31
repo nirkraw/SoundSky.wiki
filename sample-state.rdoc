@@ -25,33 +25,31 @@
         title: "Assassin",
         genre: Pop-rock",
         description: null,
-        album_id: 1,
         artist_id: 1,
-        playlists_id: [243, 543]
+        playlist_id: [243, 543]
       },
       25: {
         id: 25,
         title: "The Way You Make Me Feel",
         genre: 80's Pop",
         description: null,
-        album_id: null,
         artist_id: 2,
-        playlists_id: [3, 24, 43, 344]
+        playlist_id: [3, 24, 43, 344]
       },
      36: {
         id: 36,
         title: "Your Song",
         genre: "Rock",
         description: null,
-        album_id: 5,
         artist_id: 3,
-        playlists_id: [5, 24, 132]
+        playlist_id: [5, 24, 132]
       }
     },
-    albums: {
+    playlist: {
       1: {
         id: 1
         title: "Battle Studies",
+        playlist_type: "Album"
         genre: Pop-rock",
         description: "Battle Studies is the fourth studio album by American singer-songwriter John Mayer, released on 
                       November 17, 2009 by Columbia Records."
@@ -60,16 +58,16 @@
       5: {
         id: 5
         title: "Elton John",
+        playlist_type: "Album"
         genre: Rock",
         description: "Elton John is the second studio album by English singer-songwriter Elton John, released on 10 April 
                       1970 by DJM Records"
         artist_id: 1
       }
-    }
-    playlists: {
       24: {
         id: 24
         title: "BEST ballads of the 80's",
+        playlist_type: "Playlist"
         description: "There's never been a decade quite like it, sit back and take in the most chilling love songs known to 
                       man",
         track_id: [34, 434 , 2234, 43, 12, 32, 5],
@@ -78,10 +76,12 @@
      84: {
         id: 84
         title: "dance, dance, dance",
+        playlist_type: "Playlist"
         description: "Get up, move!",
         track_id: [33, 58, 298, 32, 43434, 54545 ,23, 32, 22, 25],
         host_id: 4
       }
+   },
    likes: {
      55: {
         id: 5
