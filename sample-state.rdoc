@@ -19,7 +19,7 @@
       }
 
     },
-    tracks {
+    tracks: {
       11: {
         id: 11,
         title: "Assassin",
