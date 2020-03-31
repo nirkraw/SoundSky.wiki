@@ -77,7 +77,7 @@
 | id            | integer       | not null, primary |
 | user_id       | string        | not null, indexed, foreign_key |
 | track_id      | integer       | not null, indexed, foreign_key |
-| comment_id    | integer       | not null, indexed, foreign_key |
+| parent_comment_id    | integer       | not null, indexed, foreign_key |
 
 * index on _user_id_,  references _users_
 * index on _track_id_,  references _tracks_
