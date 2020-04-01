@@ -10,7 +10,7 @@
 * POST /api/tracks - upload a track
 * PATCH /api/tracks/:id - edit a track
 * DELETE /api/tracks/:id - delete a track
-##playlists
+## playlists
 * GET /api/playlists - returns relevant playlists
 * POST /api/playlists - upload a playlist
 * PATCH /api/playlists/:id - edit a playlist
