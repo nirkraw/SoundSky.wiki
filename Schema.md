@@ -4,8 +4,9 @@
 | ------------- |:-------------:|:-----------------:|
 | id            | integer       | not null, primary |
 | username      | string        | not null, indexed, unique |
-| email         | string        | not null, indexed, unique |
+| email         | string        | not null, unique |
 | session_token | string        | not null, indexed, unique |
+| password_digest | string        | not null |
 | created_at    | data          | not null |
 | updated_at    | data          | not null |
 
@@ -23,6 +24,8 @@
 | title         | string        | not null |
 | description   | string        |  |
 | genre         | string        |  |
+| created_at    | data          | not null |
+| updated_at    | data          | not null |
 
 * index on _title_
 * _artist_id_ references _users_
@@ -39,6 +42,7 @@
 | title         | string        | not null |
 | description   | string        |  |
 | genre         | string        |  |
+
 
 
 * index on _title_
