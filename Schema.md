@@ -66,6 +66,7 @@
 | ------------- |:-------------:|:-----------------:|
 | id            | integer       | not null, primary |
 | user_id       | string        | not null, indexed, foreign_key |
+|body           | string        | not null,
 | track_id      | integer       | not null, indexed, foreign_key |
 | parent_comment_id    | integer       | not null, indexed, foreign_key |
 
