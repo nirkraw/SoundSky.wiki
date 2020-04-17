@@ -3,7 +3,7 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (upload, edit, delete)
-## 3. User Profile -- (4/12/20)
+## 3. User Profile/track index -- (4/12/20)
 * All posted tracks show up on a User's show page.
 * User have a cover picture and a profile picture
 * Tracks have a picture and attached audio 
