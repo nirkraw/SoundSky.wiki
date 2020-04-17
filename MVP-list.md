@@ -9,7 +9,7 @@
 * Tracks have a picture and attached audio 
 ## 4. Audio Player -- (4/14/20)
 * Users can play, pause, scroll, and change volume for any track on the page. 
-* Audio player loads with any page with a stored track. 
+* Audio player loads with any page and can store track information from previous page. 
 ## 5. Edit, Delete, Upload --(4/15/20)
 * Logged in users can edit, upload and delete tracks.
 * Deleted tracks can be played from the delete modal.
