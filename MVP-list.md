@@ -2,19 +2,18 @@
 ## 2. New account creation, login, and guest/demo login -- (4/8/20)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (upload, like, comment, search)
-## 3. Tracks and Playlists -- (4/12/20)
-* Logged in users can upload/delete/edit a track
-* Users can play a track
-* Tracks have a progress bar with continuous play
-* Logged in users can create playlists
-* Logged in users can like a playlist 
-## 4. Likes -- (4/13/20)
-* Logged in users can 'like' tracks
-* The like count is displayed for each track
-## 5. Dashboard and Profile -- (4/14/20)
-* Users have a private dashboard of liked tracks and playlists.
-* Users have a public profile with their own tracks and bio
-## 6. Search Tracks, Artists, Playlists -- (4/16/20)
-* Users can search for tracks, artists, and playlists through text
-## 7. Production README 
+* Users can't use certain features without logging in (upload, edit, delete)
+## 3. User Profile -- (4/12/20)
+* All posted tracks show up on a User's show page.
+* User have a cover picture and a profile picture
+* Tracks have a picture and attached audio 
+## 4. Audio Player -- (4/14/20)
+* Users can play, pause, scroll, and change volume for any track on the page. 
+* Audio player loads with any page with a stored track. 
+## 5. Edit, Delete, Upload --(4/15/20)
+* Logged in users can edit, upload and delete tracks.
+* Deleted tracks can be played from the delete modal.
+## 6. Splash-page (4/16/20)
+* Home page shows tracks for different users.
+* Contains links to artist pages and playable tracks.
+## 7. Production README (4/17/20)
